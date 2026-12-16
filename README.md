@@ -12,7 +12,7 @@
 - 🎓 Computer Science and Engineering graduate from NIMS University
 - 🌱 Currently building a Spring Boot e-commerce REST API
 - 💡 Interested in backend development, API design, databases, and problem solving
-- 🧩 Solved 250+ DSA problems on LeetCode
+- 🧩 Solved 300+ DSA problems on LeetCode
 - 📫 Reach me at **karansahni4580@gmail.com**
 
 ## Featured Projects
