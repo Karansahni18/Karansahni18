@@ -1,54 +1,94 @@
-<h1 align="center">Hi, I'm Karan Sahni 👋</h1>
-
-<h3 align="center">Java Backend Developer · Building secure REST APIs</h3>
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/karan-sahni-0375a8211/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:karansahni4580@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
-## About Me
-
-- 🎓 Computer Science and Engineering graduate from NIMS University
-- 🌱 Currently building a Spring Boot e-commerce REST API
-- 💡 Interested in backend development, API design, databases, and problem solving
-- 🧩 Solved 300+ DSA problems on LeetCode
-- 📫 Reach me at **karansahni4580@gmail.com**
-
-## Featured Projects
-
-| Project | Description | Stack |
-| --- | --- | --- |
-| [Study Session Tracker](https://github.com/Karansahni18/study-session-tracker) | REST API for managing study sessions with JWT authentication, per-user data isolation, validation, and MySQL persistence. | Java, Spring Boot, Spring Security, JPA, MySQL |
-| E-Commerce REST API *(in progress)* | Backend service for products, users, carts, and orders with secure role-based access. | Java, Spring Boot, Spring Security, JPA, MySQL |
-
-## Tech I Work With
-
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/JUnit%205-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit 5" />
-  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
-
-## GitHub Activity
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Karansahni18&show_icons=true&theme=tokyonight&hide_border=true" alt="Karan's GitHub stats" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Karansahni18&theme=tokyonight&hide_border=true" alt="Karan's GitHub streak" />
+  <img src="./assets/hero.svg" width="100%" alt="Karan Sahni, Java backend developer. Ledgers, webhooks and logins that have to be right." />
 </p>
 
 <p align="center">
-  <img 
-    src="https://raw.githubusercontent.com/Karansahni18/Karansahni18/main/assets/build-bot.svg"
-    alt="Build bot activating green nodes"
-    width="100%"
-  />
+  <a href="https://www.linkedin.com/in/karan-sahni-0375a8211/"><img src="./assets/btn-linkedin.svg" height="56" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="mailto:karansahni4580@gmail.com"><img src="./assets/btn-email.svg" height="56" alt="Email me" /></a>
 </p>
 
----
+I build the parts of software that aren't allowed to be wrong: ledgers that balance, webhooks that arrive twice, and accounts that stay private. My main tools are **Java, Spring Boot and PostgreSQL**.
 
-<p align="center">Open to entry-level Java backend opportunities.</p>
+I'm a Software Developer Trainee at **Soft Elevation**. Before that I was a Java Developer Intern at Labmentix and finished my B.Tech in Computer Science at NIMS University, Jaipur, in 2026. I'm open to entry-level Java backend roles.
+
+## Projects
+
+The first three have more than 450 automated tests between them.
+
+<a href="https://github.com/Karansahni18/trueup"><img src="./assets/trueup.svg" width="100%" alt="TrueUp: bank statement lines connect to matching ledger lines. When one has no match, AI suggests an account and a person confirms it." /></a>
+
+### [TrueUp](https://github.com/Karansahni18/trueup)
+
+A business gets paid, and the money reaches its bank days later, minus fees. TrueUp ties every bank line back to what really happened.
+
+- **No double counting.** Stripe webhooks are verified with HMAC, stored once, and posted by a worker that can retry safely (`FOR UPDATE SKIP LOCKED`).
+- **The database guards the books.** PostgreSQL itself rejects a ledger entry that doesn't balance, even if the Java code has a bug.
+- **AI suggests, people decide.** A model proposes an account for an unexplained line. Nothing is written until a person confirms it.
+- **300+ tests** with JUnit, Mockito and Testcontainers, run by GitHub Actions on every push.
+
+`Java 21` `Spring Boot` `PostgreSQL` `Flyway` `JWT` `Testcontainers` `Docker` `LLM API`
+
+<br />
+
+<a href="https://github.com/Karansahni18/faultforge"><img src="./assets/faultforge.svg" width="100%" alt="FaultForge: latency bars for a healthy baseline run and a degraded run of the same load, side by side." /></a>
+
+### [FaultForge](https://github.com/Karansahni18/faultforge)
+
+FaultForge probes services on a schedule and raises an alert when one turns slow or starts failing.
+
+- **Fair experiments.** It sends the same load twice to a built-in simulator, once healthy and once degraded, and compares the two.
+- **Statistics in SQL.** Success rate and p95 latency are computed in PostgreSQL instead of loading rows into Java.
+- **Hard to misuse.** An API key and a hostname allowlist block targets nobody approved.
+
+`Java 21` `Spring Boot` `Spring JDBC` `PostgreSQL` `Flyway` `JUnit`
+
+<br />
+
+<a href="https://github.com/Karansahni18/study-session-tracker"><img src="./assets/study.svg" width="400" align="right" alt="Study Session Tracker: a request for your own data gets 200, a request for someone else's gets 403." /></a>
+
+### [Study Session Tracker](https://github.com/Karansahni18/study-session-tracker)
+
+A study platform with sessions, goals, a daily checklist and an AI tutor.
+
+- Ownership checks keep every user's data private.
+- Sign-in uses short-lived JWTs and rotating refresh tokens.
+- `@EntityGraph` removed an N+1 query from the session list, so one page is one joined query.
+- 110+ tests run in GitHub Actions.
+
+`Spring Security` `JPA` `MySQL` `Swagger`
+
+<br clear="all" />
+<br />
+
+<a href="https://github.com/Karansahni18/ShopForge"><img src="./assets/shopforge.svg" width="400" align="right" alt="ShopForge: parcels move along a conveyor, one for each order." /></a>
+
+### [ShopForge](https://github.com/Karansahni18/ShopForge)
+
+The backend for an online store, built while taking a Spring Boot eCommerce course.
+
+- 28 REST endpoints cover sign-up, catalogue, cart, addresses and checkout.
+- Products can be searched, sorted and paged.
+- Placing an order records the payment, reduces stock and empties the cart in one database transaction.
+
+`Spring Boot` `Spring Security` `JWT` `JPA` `MySQL`
+
+<br clear="all" />
+
+## What I build with
+
+<img src="./assets/stack.svg" width="100%" alt="My stack by layer. API: Spring MVC, REST, Swagger/OpenAPI. Security: Spring Security, JWT, BCrypt, HMAC. Core: Java 21, Spring Boot, LLM APIs. Data access: Spring Data JPA, Hibernate, JDBC, Flyway. Databases: PostgreSQL, MySQL. Tests and delivery: JUnit, Mockito, Testcontainers, Docker, CI." />
+
+I also use Python, Maven, Postman, IntelliJ IDEA and VS Code.
+
+## What I'm learning
+
+<img src="./assets/learning.svg" width="100%" alt="Done: SQL and database design. Now: Java Masterclass, Spring Boot full stack, data structures in Java. Next: microservices with Kafka, Spring AI with RAG and MCP, LLM engineering, AI agents." />
+
+I've solved 300+ LeetCode problems, took part in Smart India Hackathon 2025, and co-founded my university's chess club.
+
+## Lately on GitHub
+
+<img src="./assets/skyline.svg" width="100%" alt="A 3D skyline of my GitHub contributions over the last 26 weeks. Taller towers are busier days." />
+
+<p align="center"><sub>Each tower is a day. A <a href="./scripts/skyline.py">Python script</a> and a GitHub Action redraw the skyline every morning.</sub></p>
